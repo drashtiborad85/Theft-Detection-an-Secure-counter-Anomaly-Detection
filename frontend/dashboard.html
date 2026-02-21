@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RetailGuard AI Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>RetailGuard Monitoring Dashboard</h1>
+        <a href="index.html" class="btn-primary">Back to Home</a>
+    </header>
+
+    <div class="dashboard-container">
+
+        <!-- Video Panel -->
+        <div class="panel video-panel">
+            <h2>Live CCTV Feed</h2>
+            <div class="video-placeholder">
+                CCTV STREAM
+            </div>
+        </div>
+
+        <!-- Right Side Panels -->
+        <div class="right-panels">
+
+            <div class="panel">
+                <h2>POS Logs</h2>
+                <div id="pos-logs" class="log-box">
+                    Waiting for events...
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Drawer Status</h2>
+                <div id="drawer-status" class="status-indicator safe">
+                    CLOSED
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Alerts</h2>
+                <div id="alerts" class="alert-box">
+                    No alerts
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Controls</h2>
+                <button id="simulate-pos" class="btn-primary">Simulate POS Event</button>
+                <button id="simulate-drawer" class="btn-danger">Simulate Drawer Open</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

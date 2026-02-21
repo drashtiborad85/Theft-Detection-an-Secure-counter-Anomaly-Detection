@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>POS Security - Notepad Edition</title>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #eef2f7; margin: 0; }
+        header { background: #0b3d91; color: white; padding: 15px; text-align: center; }
+        .container { display: flex; padding: 20px; gap: 20px; }
+        .card { background: white; padding: 20px; border-radius: 10px; flex: 1; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        /* Video Container */
+        .video-wrapper { position: relative; width: 100%; }
+        video { width: 100%; border-radius: 8px; background: #000; transform: scaleX(-1); }
+        canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transform: scaleX(-1); }
+
+        /* Table Styling */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #0b3d91; color: white; }
+        
+        .alert-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 0, 0, 0.9); color: white; z-index: 10000;
+            flex-direction: column; align-items: center; justify-content: center; font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div id="alert" class="alert-overlay">
+    <h1>⚠️ SECURITY THREAT ⚠️</h1>
+    <p>Hands Up Detected!</p>
+    <button onclick="document.getElementById('alert').style.display='none'" style="padding:15px; cursor:pointer;">DISARM SYSTEM</button>
+</div>
+
+<header><h1>Smart POS Security Monitor</h1></header>
+
+<div class="container">
+    <div class="card">
+        <h2>Live Surveillance</h2>
+        <div class="video-wrapper">
+            <video id="input_video"></video>
+            <canvas id="output_canvas"></canvas>
+        </div>
+        <p>Status: <b id="stat" style="color:green">SCANNING...</b></p>
+    </div>
+
+    <div class="card">
+        <h2>Transaction Log</h2>
+        <button onclick="newSale()" style="padding:10px 20px; background:#0b3d91; color:white; border:none; border-radius:5px; cursor:pointer;">+ New Sale</button>
+        <table>
+            <thead><tr><th>ID</th><th>Price</th><th>Customer</th><th>Status</th></tr></thead>
+            <tbody id="txList"></tbody>
+        </table>
+    </div>
+</div>
+
+<script>
+    const videoElement = document.getElementById('input_video');
+    const canvasElement = document.getElementById('output_canvas');
+    const canvasCtx = canvasElement.getContext('2d');
+    const stat = document.getElementById('stat');
+
+    // 1. Transaction Logic
+    function newSale() {
+        const id = Math.floor(Math.random() * 9000) + 1000;
+        const row = document.getElementById('txList').insertRow(0);
+        row.innerHTML = `<td>#${id}</td><td>₹${(Math.random()*500).toFixed(2)}</td><td id="u-${id}">--</td>
+                         <td><button onclick="pay('${id}')">Process Payment</button></td>`;
+    }
+
+    function pay(id) {
+        const name = prompt("Enter Customer Name:");
+        if(name) {
+            document.getElementById(`u-${id}`).innerText = name;
+            event.target.innerText = "Paid ✅";
+            event.target.disabled = true;
+            event.target.style.background = "green";
+        }
+    }
+
+    // 2. Hand Tracking Logic
+    function onResults(results) {
+        // Draw the hand landmarks so you know it's working
+        canvasCtx.save();
+        canvasCtx.clearRect(0, 0, canvasElement.width, canvasElement.height);
+        if (results.multiHandLandmarks) {
+            for (const landmarks of results.multiHandLandmarks) {
+                drawConnectors(canvasCtx, landmarks, HAND_CONNECTIONS, {color: '#00FF00', lineWidth: 5});
+                drawLandmarks(canvasCtx, landmarks, {color: '#FF0000', lineWidth: 2});
+
+                // ALERT TRIGGER: If tip of index finger (8) is higher than wrist (0)
+                // In coordinates, lower Y means higher on screen.
+                if (landmarks[8].y < landmarks[0].y - 0.3) {
+                    document.getElementById('alert').style.display = 'flex';
+                    stat.innerText = "THREAT DETECTED!";
+                    stat.style.color = "red";
+                }
+            }
+        }
+        canvasCtx.restore();
+    }
+
+    const hands = new Hands({locateFile: (file) => `https://cdn.jsdelivr.net/npm/@mediapipe/hands/${file}`});
+    hands.setOptions({ maxNumHands: 1, modelComplexity: 1, minDetectionConfidence: 0.5, minTrackingConfidence: 0.5 });
+    hands.onResults(onResults);
+
+    const camera = new Camera(videoElement, {
+        onFrame: async () => { await hands.send({image: videoElement}); },
+        width: 1280, height: 720
+    });
+    camera.start();
+</script>
+</body>
+</html>

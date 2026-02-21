@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<!-- saved from url=(0180)https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html -->
+<html lang="en" class="scroll-smooth"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailGuard | Intelligent Theft Monitoring</title>
+    <script src="./RetailGuard _ Intelligent Theft Monitoring_files/saved_resource"></script>
+    <link rel="stylesheet" href="./RetailGuard _ Intelligent Theft Monitoring_files/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0a0e1a',
+                            800: '#0d1117',
+                            700: '#161b22',
+                        },
+                        brand: {
+                            red: '#ef4444',
+                            orange: '#f97316',
+                            green: '#22c55e'
+                        }
+                    },
+                    animation: {
+                        'scanline': 'scanline 4s linear infinite',
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        scanline: {
+                            '0%': { transform: 'translateY(-100%)' },
+                            '100%': { transform: 'translateY(100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0e1a;
+            color: #e2e8f0;
+        }
+        .grid-pattern {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .scanline-overlay {
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.1) 51%);
+            background-size: 100% 4px;
+        }
+        .video-glow {
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.1) inset;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d1117;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-right-2{right:-0.5rem}.-top-2{top:-0.5rem}.bottom-0{bottom:0px}.bottom-16{bottom:4rem}.bottom-2{bottom:0.5rem}.bottom-3{bottom:0.75rem}.left-0{left:0px}.left-1\/2{left:50%}.left-2{left:0.5rem}.left-3{left:0.75rem}.left-\[16\%\]{left:16%}.right-0{right:0px}.right-2{right:0.5rem}.right-3{right:0.75rem}.right-\[16\%\]{right:16%}.start-0{inset-inline-start:0px}.top-0{top:0px}.top-1\/2{top:50%}.top-12{top:3rem}.top-2{top:0.5rem}.top-3{top:0.75rem}.-z-10{z-index:-10}.z-0{z-index:0}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.ml-auto{margin-left:auto}.mr-2{margin-right:0.5rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[21\/9\]{aspect-ratio:21/9}.aspect-video{aspect-ratio:16 / 9}.h-0\.5{height:0.125rem}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-24{height:6rem}.h-3{height:0.75rem}.h-32{height:8rem}.h-4{height:1rem}.h-64{height:16rem}.h-8{height:2rem}.h-\[600px\]{height:600px}.h-full{height:100%}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-24{width:6rem}.w-3{width:0.75rem}.w-32{width:8rem}.w-4{width:1rem}.w-40{width:10rem}.w-64{width:16rem}.w-8{width:2rem}.w-\[800px\]{width:800px}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes scanline{0%{transform:translateY(-100%)}100%{transform:translateY(100%)}}.animate-scanline{animation:scanline 4s linear infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-800 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(31 41 55 / var(--tw-divide-opacity, 1))}.self-center{align-self:center}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-t-xl{border-top-left-radius:0.75rem;border-top-right-radius:0.75rem}.rounded-bl-full{border-bottom-left-radius:9999px}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-2{border-left-width:2px}.border-l-4{border-left-width:4px}.border-r-2{border-right-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-t-4{border-top-width:4px}.border-gray-600{--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-green-500{--tw-border-opacity:1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.border-green-900{--tw-border-opacity:1;border-color:rgb(20 83 45 / var(--tw-border-opacity, 1))}.border-orange-500{--tw-border-opacity:1;border-color:rgb(249 115 22 / var(--tw-border-opacity, 1))}.border-orange-500\/20{border-color:rgb(249 115 22 / 0.2)}.border-red-500{--tw-border-opacity:1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.border-red-500\/20{border-color:rgb(239 68 68 / 0.2)}.border-red-600{--tw-border-opacity:1;border-color:rgb(220 38 38 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-blue-500\/10{background-color:rgb(59 130 246 / 0.1)}.bg-gray-500{--tw-bg-opacity:1;background-color:rgb(107 114 128 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-green-500\/10{background-color:rgb(34 197 94 / 0.1)}.bg-green-500\/30{background-color:rgb(34 197 94 / 0.3)}.bg-navy-700{--tw-bg-opacity:1;background-color:rgb(22 27 34 / var(--tw-bg-opacity, 1))}.bg-navy-800{--tw-bg-opacity:1;background-color:rgb(13 17 23 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(10 14 26 / var(--tw-bg-opacity, 1))}.bg-navy-900\/50{background-color:rgb(10 14 26 / 0.5)}.bg-navy-900\/80{background-color:rgb(10 14 26 / 0.8)}.bg-orange-500\/10{background-color:rgb(249 115 22 / 0.1)}.bg-orange-500\/20{background-color:rgb(249 115 22 / 0.2)}.bg-orange-500\/5{background-color:rgb(249 115 22 / 0.05)}.bg-purple-500\/10{background-color:rgb(168 85 247 / 0.1)}.bg-red-400{--tw-bg-opacity:1;background-color:rgb(248 113 113 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-red-500\/10{background-color:rgb(239 68 68 / 0.1)}.bg-red-500\/20{background-color:rgb(239 68 68 / 0.2)}.bg-red-500\/5{background-color:rgb(239 68 68 / 0.05)}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-red-600\/20{background-color:rgb(220 38 38 / 0.2)}.bg-red-600\/5{background-color:rgb(220 38 38 / 0.05)}.bg-teal-500\/10{background-color:rgb(20 184 166 / 0.1)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-navy-900{--tw-gradient-from:#0a0e1a var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 14 26 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-500{--tw-gradient-from:#ef4444 var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-600{--tw-gradient-from:#dc2626 var(--tw-gradient-from-position);--tw-gradient-to:rgb(220 38 38 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-900{--tw-gradient-from:#7f1d1d var(--tw-gradient-from-position);--tw-gradient-to:rgb(127 29 29 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-navy-900{--tw-gradient-to:#0a0e1a var(--tw-gradient-to-position)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-orange-600{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.to-orange-900{--tw-gradient-to:#7c2d12 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-20{padding-bottom:5rem}.pb-8{padding-bottom:2rem}.pl-4{padding-left:1rem}.pt-16{padding-top:4rem}.pt-32{padding-top:8rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-brand-orange{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(10 14 26 / var(--tw-text-opacity, 1))}.text-orange-400{--tw-text-opacity:1;color:rgb(251 146 60 / var(--tw-text-opacity, 1))}.text-orange-500{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-purple-500{--tw-text-opacity:1;color:rgb(168 85 247 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-30{opacity:0.3}.opacity-40{opacity:0.4}.opacity-75{opacity:0.75}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-green-500\/10{--tw-shadow-color:rgb(34 197 94 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-orange-500\/10{--tw-shadow-color:rgb(249 115 22 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-red-500\/10{--tw-shadow-color:rgb(239 68 68 / 0.1);--tw-shadow:var(--tw-shadow-colored)}.shadow-red-500\/20{--tw-shadow-color:rgb(239 68 68 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-blue-500:hover{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.hover\:border-green-500:hover{--tw-border-opacity:1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.hover\:border-orange-500:hover{--tw-border-opacity:1;border-color:rgb(249 115 22 / var(--tw-border-opacity, 1))}.hover\:border-purple-500:hover{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.hover\:border-red-500:hover{--tw-border-opacity:1;border-color:rgb(239 68 68 / var(--tw-border-opacity, 1))}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-500\/10:hover{background-color:rgb(249 115 22 / 0.1)}.hover\:bg-red-500\/20:hover{background-color:rgb(239 68 68 / 0.2)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:bg-gradient-to-bl:hover{background-image:linear-gradient(to bottom left, var(--tw-gradient-stops))}.hover\:text-red-400:hover{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-red-500\/30:hover{--tw-shadow-color:rgb(239 68 68 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-red-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(252 165 165 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:bg-blue-500\/20{background-color:rgb(59 130 246 / 0.2)}.group:hover .group-hover\:bg-green-500\/20{background-color:rgb(34 197 94 / 0.2)}.group:hover .group-hover\:bg-orange-500\/20{background-color:rgb(249 115 22 / 0.2)}.group:hover .group-hover\:bg-purple-500\/20{background-color:rgb(168 85 247 / 0.2)}.group:hover .group-hover\:bg-red-500\/20{background-color:rgb(239 68 68 / 0.2)}.group:hover .group-hover\:bg-teal-500\/20{background-color:rgb(20 184 166 / 0.2)}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:order-1{order:1}.md\:order-2{order:2}.md\:col-span-1{grid-column:span 1 / span 1}.md\:mt-0{margin-top:0px}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-auto{width:auto}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:space-x-0 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0px * var(--tw-space-x-reverse));margin-left:calc(0px * calc(1 - var(--tw-space-x-reverse)))}.md\:space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.md\:border-0{border-width:0px}.md\:bg-transparent{background-color:transparent}.md\:p-0{padding:0px}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:hover\:bg-transparent:hover{background-color:transparent}.md\:hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-7xl{font-size:4.5rem;line-height:1}}.rtl\:space-x-reverse:where([dir="rtl"], [dir="rtl"] *) > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:1}</style></head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 top-0 start-0 border-b border-white/10 bg-navy-900/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between px-4 py-3">
+            <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <div class="w-10 h-10 bg-gradient-to-br from-red-600 to-orange-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-red-500/20">
+                    <i class="fas fa-shield-halved text-xl"></i>
+                </div>
+                <span class="self-center text-xl font-bold whitespace-nowrap text-white tracking-tight">Retail<span class="text-red-500">Guard</span></span>
+            </a>
+            <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                <button type="button" class="text-white bg-gradient-to-r from-red-600 to-orange-600 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center transition-all duration-300 shadow-lg shadow-red-500/20">Get Started</button>
+                <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none" aria-controls="navbar-sticky" aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+                <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-700 rounded-lg bg-navy-800 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent">
+                    <li>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#features" class="block py-2 px-3 text-gray-300 rounded hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 transition-colors">Features</a>
+                    </li>
+                    <li>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#how-it-works" class="block py-2 px-3 text-gray-300 rounded hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 transition-colors">How It Works</a>
+                    </li>
+                    <li>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#dashboard" class="block py-2 px-3 text-gray-300 rounded hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 transition-colors">Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#alerts" class="block py-2 px-3 text-gray-300 rounded hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 transition-colors">Alerts</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute inset-0 grid-pattern z-0 opacity-40"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-900 via-transparent to-navy-900 z-10"></div>
+        
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-navy-800 border border-white/10 mb-8 animate-fade-in-up">
+                <i class="fas fa-robot text-brand-orange"></i>
+                <span class="text-sm font-medium text-gray-300">AI-Powered Security System</span>
+                <span class="flex h-3 w-3 relative ml-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                </span>
+                <span class="text-xs font-bold text-red-500 tracking-wider">LIVE</span>
+            </div>
+
+            <!-- Heading -->
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 tracking-tight">
+                Smart Retail <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">Theft Monitoring</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Protect your retail business with intelligent video surveillance synchronized with your POS system. Detect, record, and review suspicious billing activity in real-time.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+                <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="inline-flex justify-center items-center py-4 px-8 text-base font-bold text-white rounded-lg bg-gradient-to-r from-red-600 to-orange-600 hover:shadow-lg hover:shadow-red-500/30 transition-all duration-300 transform hover:-translate-y-1">
+                    Get Started Now
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#dashboard" class="inline-flex justify-center items-center py-4 px-8 text-base font-bold text-gray-300 rounded-lg border border-gray-600 hover:bg-white/5 hover:text-white transition-all duration-300">
+                    <i class="fas fa-play mr-2 text-red-500"></i>
+                    Watch Demo
+                </a>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center border-t border-white/10 pt-8 max-w-5xl mx-auto">
+                <div>
+                    <div class="text-2xl font-bold text-white mb-1">500+</div>
+                    <div class="text-sm text-gray-500">Stores Protected</div>
+                </div>
+                <div>
+                    <div class="text-2xl font-bold text-white mb-1">99.9%</div>
+                    <div class="text-sm text-gray-500">System Uptime</div>
+                </div>
+                <div>
+                    <div class="text-2xl font-bold text-white mb-1">&lt; 2s</div>
+                    <div class="text-sm text-gray-500">Alert Latency</div>
+                </div>
+                <div>
+                    <div class="text-2xl font-bold text-white mb-1">30-Day</div>
+                    <div class="text-sm text-gray-500">Cloud Retention</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="py-20 bg-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">How RetailGuard Works</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-red-500 to-orange-500 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 relative">
+                <!-- Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-red-900 to-orange-900 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-24 h-24 mx-auto bg-navy-700 border-2 border-red-500 rounded-full flex items-center justify-center mb-6 shadow-lg shadow-red-500/10 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-video text-3xl text-red-400"></i>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-white text-navy-900 rounded-full flex items-center justify-center font-bold">1</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Video Capture</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed px-4">Dual HD cameras capture biller behavior and cash drawer activity with wide-angle coverage.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-24 h-24 mx-auto bg-navy-700 border-2 border-orange-500 rounded-full flex items-center justify-center mb-6 shadow-lg shadow-orange-500/10 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-sync-alt text-3xl text-orange-400"></i>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-white text-navy-900 rounded-full flex items-center justify-center font-bold">2</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">POS Sync</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed px-4">Transaction timestamps from your POS are matched frame-accurately with video clips instantly.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-24 h-24 mx-auto bg-navy-700 border-2 border-green-500 rounded-full flex items-center justify-center mb-6 shadow-lg shadow-green-500/10 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-bell text-3xl text-green-400"></i>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-white text-navy-900 rounded-full flex items-center justify-center font-bold">3</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Alert &amp; Review</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed px-4">AI analyzes data to flag anomalies. Security teams receive instant alerts for immediate review.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MOCK DASHBOARD -->
+    <section id="dashboard" class="py-20 relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-red-500/5 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-white">Live Dashboard</h2>
+                    <p class="text-gray-400 mt-2">Real-time monitoring console</p>
+                </div>
+                <div class="flex gap-2">
+                    <span class="bg-red-500/10 text-red-400 text-xs font-semibold px-3 py-1 rounded-full border border-red-500/20">3 Alerts Today</span>
+                    <span class="bg-orange-500/10 text-orange-400 text-xs font-semibold px-3 py-1 rounded-full border border-orange-500/20">1 Critical</span>
+                </div>
+            </div>
+
+            <!-- Dashboard Card -->
+            <div class="bg-navy-800 border border-gray-700 rounded-xl overflow-hidden shadow-2xl">
+                <!-- Dashboard Nav -->
+                <div class="flex border-b border-gray-700 bg-navy-900/50">
+                    <button class="px-6 py-4 text-sm font-medium text-red-500 border-b-2 border-red-500 hover:text-red-400 transition-colors">Overview</button>
+                    <button class="px-6 py-4 text-sm font-medium text-gray-400 hover:text-white transition-colors">Transactions</button>
+                    <button class="px-6 py-4 text-sm font-medium text-gray-400 hover:text-white transition-colors">Alerts</button>
+                    <button class="px-6 py-4 text-sm font-medium text-gray-400 hover:text-white transition-colors">Reports</button>
+                    <div class="ml-auto flex items-center px-4">
+                        <span class="h-2 w-2 rounded-full bg-green-500 animate-pulse mr-2"></span>
+                        <span class="text-xs text-green-500 font-mono">SYSTEM ONLINE</span>
+                    </div>
+                </div>
+
+                <!-- Dashboard Content -->
+                <div class="p-6 grid lg:grid-cols-3 gap-6">
+                    <!-- Left: Video Feeds -->
+                    <div class="lg:col-span-2 space-y-4">
+                        <!-- Cam 1 -->
+                        <div class="relative bg-black rounded-lg overflow-hidden border border-gray-800 aspect-video group">
+                            <!-- Simulated Video Content -->
+                            <div class="absolute inset-0 flex items-center justify-center opacity-30">
+                                <!-- CSS Silhouette Art -->
+                                <div class="relative w-32 h-32">
+                                    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-16 bg-gray-500 rounded-t-xl"></div>
+                                    <div class="absolute bottom-16 left-1/2 -translate-x-1/2 w-12 h-12 bg-gray-500 rounded-full"></div>
+                                    <div class="absolute bottom-0 left-0 w-full h-8 bg-gray-700"></div> <!-- Counter -->
+                                </div>
+                            </div>
+                            <!-- Overlays -->
+                            <div class="absolute top-0 left-0 w-full h-full scanline-overlay pointer-events-none"></div>
+                            <div class="absolute top-0 w-full h-1 bg-green-500/30 animate-scanline"></div>
+                            
+                            <div class="absolute top-3 left-3 flex items-center gap-2">
+                                <span class="bg-black/70 px-2 py-0.5 text-xs text-green-400 font-mono border border-green-900 rounded">CAM 01 - REGISTER</span>
+                            </div>
+                            <div class="absolute top-3 right-3 flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-red-600 animate-pulse"></div>
+                                <span class="text-xs text-red-600 font-bold tracking-widest">REC</span>
+                            </div>
+                            <div class="absolute bottom-3 right-3">
+                                <span class="text-xs text-green-400 font-mono" id="live-clock-1">02:16:05</span>
+                            </div>
+                            <!-- Corner Markers -->
+                            <div class="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-white/20"></div>
+                            <div class="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-white/20"></div>
+                            <div class="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-white/20"></div>
+                            <div class="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-white/20"></div>
+                        </div>
+
+                        <!-- Cam 2 -->
+                        <div class="relative bg-black rounded-lg overflow-hidden border border-gray-800 aspect-[21/9] group">
+                            <div class="absolute inset-0 flex items-center justify-center opacity-30">
+                                <div class="w-40 h-24 border-2 border-gray-600 rounded flex items-center justify-center">
+                                    <span class="text-gray-700 text-xs">CASH DRAWER AREA</span>
+                                </div>
+                            </div>
+                            <div class="absolute top-0 left-0 w-full h-full scanline-overlay pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 flex items-center gap-2">
+                                <span class="bg-black/70 px-2 py-0.5 text-xs text-green-400 font-mono border border-green-900 rounded">CAM 02 - OVERHEAD</span>
+                            </div>
+                            <div class="absolute bottom-3 right-3">
+                                <span class="text-xs text-green-400 font-mono" id="live-clock-2">02:16:05</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Transaction Log -->
+                    <div class="bg-navy-900 border border-gray-700 rounded-lg flex flex-col h-full overflow-hidden">
+                        <div class="px-4 py-3 border-b border-gray-700 bg-navy-800">
+                            <h3 class="text-sm font-bold text-gray-200">Live POS Feed</h3>
+                        </div>
+                        <div class="overflow-auto flex-1">
+                            <table class="w-full text-left text-xs font-mono">
+                                <thead class="text-gray-500 bg-navy-900 sticky top-0">
+                                    <tr>
+                                        <th class="px-4 py-2">Time</th>
+                                        <th class="px-2 py-2">ID</th>
+                                        <th class="px-2 py-2">Amt</th>
+                                        <th class="px-2 py-2">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-800 text-gray-300">
+                                    <tr class="bg-red-500/10 hover:bg-red-500/20 transition-colors cursor-pointer border-l-2 border-red-500">
+                                        <td class="px-4 py-2">14:31:02</td>
+                                        <td class="px-2 py-2">TXN-4822</td>
+                                        <td class="px-2 py-2">0.00</td>
+                                        <td class="px-2 py-2 text-red-500 font-bold">ALERT</td>
+                                    </tr>
+                                    <tr class="hover:bg-white/5 transition-colors cursor-pointer">
+                                        <td class="px-4 py-2">14:28:15</td>
+                                        <td class="px-2 py-2">TXN-4821</td>
+                                        <td class="px-2 py-2">$7.30</td>
+                                        <td class="px-2 py-2 text-green-500">NORMAL</td>
+                                    </tr>
+                                    <tr class="bg-orange-500/5 hover:bg-orange-500/10 transition-colors cursor-pointer border-l-2 border-orange-500">
+                                        <td class="px-4 py-2">14:25:40</td>
+                                        <td class="px-2 py-2">TXN-4820</td>
+                                        <td class="px-2 py-2">VOID</td>
+                                        <td class="px-2 py-2 text-orange-400">WARN</td>
+                                    </tr>
+                                    <tr class="hover:bg-white/5 transition-colors cursor-pointer">
+                                        <td class="px-4 py-2">14:23:12</td>
+                                        <td class="px-2 py-2">TXN-4819</td>
+                                        <td class="px-2 py-2">$45.20</td>
+                                        <td class="px-2 py-2 text-green-500">NORMAL</td>
+                                    </tr>
+                                    <tr class="hover:bg-white/5 transition-colors cursor-pointer">
+                                        <td class="px-4 py-2">14:20:05</td>
+                                        <td class="px-2 py-2">TXN-4818</td>
+                                        <td class="px-2 py-2">$12.99</td>
+                                        <td class="px-2 py-2 text-green-500">NORMAL</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES GRID -->
+    <section id="features" class="py-20 bg-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Complete Retail Security Suite</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Everything you need to monitor, detect, and prevent internal theft.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-blue-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-blue-500/20">
+                        <i class="fas fa-video text-blue-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Dual Camera Monitoring</h3>
+                    <p class="text-gray-400 text-sm">Synchronized feeds for both biller activity and overhead drawer view.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-purple-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-purple-500/20">
+                        <i class="fas fa-clock text-purple-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">POS Timestamp Sync</h3>
+                    <p class="text-gray-400 text-sm">Perfect synchronization between transaction logs and video frames.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-red-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-red-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-500/20">
+                        <i class="fas fa-bell text-red-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Real-time Alerts</h3>
+                    <p class="text-gray-400 text-sm">Instant notifications via SMS, Email, or App when anomalies occur.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-green-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-green-500/20">
+                        <i class="fas fa-download text-green-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Clip Export</h3>
+                    <p class="text-gray-400 text-sm">One-click download of evidence clips with embedded metadata.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-orange-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-500/20">
+                        <i class="fas fa-brain text-orange-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">AI Anomaly Detection</h3>
+                    <p class="text-gray-400 text-sm">Smart algorithms detect patterns like sweet-hearting and fake scans.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="p-6 bg-navy-900 border border-gray-700 rounded-xl hover:border-teal-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-teal-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-teal-500/20">
+                        <i class="fas fa-chart-line text-teal-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Audit Reports</h3>
+                    <p class="text-gray-400 text-sm">Comprehensive daily and weekly reports on store security performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALERT TYPES -->
+    <section id="alerts" class="py-20 bg-navy-900 relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute right-0 top-0 w-64 h-64 bg-red-600/5 rounded-bl-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h2 class="text-3xl font-bold text-white mb-8 border-l-4 border-red-500 pl-4">Common Theft Patterns Detected</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Alert 1 -->
+                <div class="bg-navy-800 rounded-lg p-5 border-t-4 border-red-500 shadow-lg">
+                    <div class="flex justify-between items-start mb-3">
+                        <i class="fas fa-cash-register text-2xl text-gray-300"></i>
+                        <span class="bg-red-500/20 text-red-500 text-xs font-bold px-2 py-1 rounded">HIGH RISK</span>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">No-Sale Drawer Open</h3>
+                    <p class="text-sm text-gray-400">Drawer opened without any transaction recorded in the POS system.</p>
+                </div>
+
+                <!-- Alert 2 -->
+                <div class="bg-navy-800 rounded-lg p-5 border-t-4 border-orange-500 shadow-lg">
+                    <div class="flex justify-between items-start mb-3">
+                        <i class="fas fa-receipt text-2xl text-gray-300"></i>
+                        <span class="bg-orange-500/20 text-orange-500 text-xs font-bold px-2 py-1 rounded">MEDIUM RISK</span>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Void After Departure</h3>
+                    <p class="text-sm text-gray-400">Refund or void processed after the customer has left the billing area.</p>
+                </div>
+
+                <!-- Alert 3 -->
+                <div class="bg-navy-800 rounded-lg p-5 border-t-4 border-red-500 shadow-lg">
+                    <div class="flex justify-between items-start mb-3">
+                        <i class="fas fa-coins text-2xl text-gray-300"></i>
+                        <span class="bg-red-500/20 text-red-500 text-xs font-bold px-2 py-1 rounded">HIGH RISK</span>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Cash Discrepancy</h3>
+                    <p class="text-sm text-gray-400">POS calculated total does not match physical drawer amount.</p>
+                </div>
+
+                <!-- Alert 4 -->
+                <div class="bg-navy-800 rounded-lg p-5 border-t-4 border-red-600 shadow-lg">
+                    <div class="flex justify-between items-start mb-3">
+                        <i class="fas fa-user-lock text-2xl text-gray-300"></i>
+                        <span class="bg-red-600/20 text-red-600 text-xs font-bold px-2 py-1 rounded">CRITICAL</span>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Unauthorized Access</h3>
+                    <p class="text-sm text-gray-400">Drawer accessed outside of assigned shift hours or by unknown ID.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="py-10 bg-black border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-around gap-8 text-center">
+            <div class="flex items-center gap-3 text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span class="font-medium">99.9% Uptime</span>
+            </div>
+            <div class="flex items-center gap-3 text-gray-400">
+                <i class="fas fa-bolt text-yellow-500"></i>
+                <span class="font-medium">&lt; 2s Alert Latency</span>
+            </div>
+            <div class="flex items-center gap-3 text-gray-400">
+                <i class="fas fa-database text-blue-500"></i>
+                <span class="font-medium">30-Day Video Retention</span>
+            </div>
+            <div class="flex items-center gap-3 text-gray-400">
+                <i class="fas fa-plug text-white"></i>
+                <span class="font-medium">100% POS Compatible</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-900 pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-shield-halved text-2xl text-red-500"></i>
+                        <span class="text-2xl font-bold text-white">RetailGuard</span>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-4">Securing retail businesses with next-generation AI surveillance technology.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="text-gray-400 hover:text-white"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Features</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Pricing</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Live Demo</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">API</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">About Us</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Blog</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Careers</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Partners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Documentation</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Contact Support</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">System Status</a></li>
+                        <li><a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-red-500 transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">© 2024 RetailGuard. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-500">
+                    <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-white">Terms</a>
+                    <a href="https://dede3phc22dgx.cloudfront.net/creao2/498b2324-8180-4837-829c-987a9c6785b1/08111330-1061-703d-20a9-559621a7c1d3/2b12de49-5bd2-4b58-a230-a01a2160a166/artifact_retailguard.html#" class="hover:text-white">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update Live Clocks
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('en-US', { hour12: false });
+            document.getElementById('live-clock-1').textContent = timeString;
+            document.getElementById('live-clock-2').textContent = timeString;
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+
+        // Mobile Menu Toggle
+        const btn = document.querySelector('[data-collapse-toggle="navbar-sticky"]');
+        const menu = document.getElementById('navbar-sticky');
+        
+        btn.addEventListener('click', () => {
+            const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', !isExpanded);
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body></html>
